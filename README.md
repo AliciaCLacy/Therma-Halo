@@ -1,4 +1,4 @@
-# Therma' Gamma 
+# Therma - Halo
  HEATSCORE 
 • Aggregates all platforms in real time (VR concerts, social, DSPs, DJ spins, merch).
 • Integrates a ByteSignature watermark that identifies any use of the artist's music.
