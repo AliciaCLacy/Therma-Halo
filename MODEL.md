@@ -10,8 +10,8 @@ Innovation percentage declaration (Alicia C. Lacy, November 10, 2026): 80% human
 - **Model name on record:** alicia-c-lacy/therma-halo
 - **Ollama account:** notableradio (notableradio@icloud.com) — on Ollama it publishes under her account namespace as **notableradio/therma-halo**
 - **Base model:** glm-5.3-flash — the model her Ollama account verifiably runs (first real reply received December 8, 2026, through the secure connector)
-- **Source package:** `~/workspace/maat-build/packages/therma-halo/` (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/Therma-Halo, 5 files packaged, 11 commits (first 2026-01-12, last 2026-03-11)
-- **Definition file:** `Modelfile`, beside this card, in `~/workspace/maat-build/models/therma-halo/`
+- **Source package:** (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/Therma-Halo, 5 files packaged, 11 commits (first 2026-01-12, last 2026-03-11)
+- **Definition file:** `Modelfile`, beside this card
 
 ## What the model carries
 
